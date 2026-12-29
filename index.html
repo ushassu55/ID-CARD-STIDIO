@@ -1,39 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Usha ID Card Studio | School & College ID Cards</title>
-<meta name="description" content="Usha ID Card Studio designs ID cards for schools and colleges in Vijayawada, Andhra Pradesh.">
+<meta name="description" content="School and college ID card design services in Vijayawada, Andhra Pradesh.">
 <style>
-:root{--blue:#dff3ff;--deep:#17618b;--ink:#173042}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7fcff;line-height:1.6}
-header{background:var(--blue);padding:22px 6%;display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap}
-.brand{font-size:1.35rem;font-weight:800;color:var(--deep)}nav a{color:var(--deep);text-decoration:none;margin-left:18px;font-weight:600}
-.hero{padding:76px 6%;text-align:center;background:linear-gradient(135deg,#eaf8ff,#cceaff)}
-.hero h1{font-size:clamp(2rem,5vw,3.3rem);margin:0 0 12px;color:var(--deep)}
-.hero p{font-size:1.15rem;max-width:680px;margin:0 auto 25px}
-.button{display:inline-block;background:var(--deep);color:white;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:700}
-section{padding:48px 6%;max-width:1100px;margin:auto}h2{text-align:center;color:var(--deep);font-size:2rem}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}
-.card{background:white;border:1px solid #d6eaf5;border-radius:12px;padding:22px;box-shadow:0 5px 18px #164e6b0d}
-.card h3{color:var(--deep);margin-top:0}.contact{text-align:center;background:#eaf7ff;border-radius:14px;padding:30px}
-.contact a{color:var(--deep);font-weight:700}footer{text-align:center;padding:22px;background:#dff3ff;color:#31566c}
-@media(max-width:560px){nav a{margin:0 10px 0 0}.hero{padding:55px 5%}}
-</style>
-</head>
+:root{--pale:#dff3ff;--blue:#17618b;--ink:#173042}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:#f7fcff;line-height:1.6}
+header{background:var(--pale);padding:17px 6%;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{font-size:1.25rem;font-weight:800;color:var(--blue)}nav{display:flex;gap:16px;flex-wrap:wrap}nav a{color:var(--blue);text-decoration:none;font-weight:700;font-size:.95rem}
+.hero{padding:76px 6%;text-align:center;background:linear-gradient(135deg,#eaf8ff,#cceaff)}.hero h1{font-size:clamp(2rem,5vw,3.3rem);margin:0 0 12px;color:var(--blue)}.hero p{font-size:1.12rem;max-width:680px;margin:0 auto 25px}
+.button{display:inline-block;background:var(--blue);color:white;padding:12px 21px;border-radius:8px;text-decoration:none;font-weight:700;border:0;cursor:pointer}
+section{padding:48px 6%;max-width:1100px;margin:auto}h2{text-align:center;color:var(--blue);font-size:2rem;margin-top:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:25px}.card{background:white;border:1px solid #d6eaf5;border-radius:12px;padding:22px;box-shadow:0 5px 18px #164e6b0d}.card h3{color:var(--blue);margin-top:0}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:22px;margin-top:25px}.sample{background:#fff;border:1px solid #d6eaf5;border-radius:14px;padding:18px;text-align:center;box-shadow:0 5px 18px #164e6b0d}
+.idcard{width:170px;height:245px;margin:5px auto 14px;border:2px solid #17618b;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 5px 12px #0002}
+.idhead{background:#17618b;color:white;padding:10px 5px;font-size:11px;font-weight:bold}.portrait{width:62px;height:70px;border-radius:7px;background:linear-gradient(135deg,#dceef8,#a9d5ed);margin:13px auto 8px;display:grid;place-items:center;color:#17618b;font-size:24px}.idname{font-weight:bold;font-size:12px}.idmeta{font-size:9px;color:#526b7a;margin:4px}.idfoot{background:#dff3ff;padding:7px;font-size:9px;margin-top:10px}
+.formbox{max-width:650px;margin:25px auto 0;background:white;border:1px solid #d6eaf5;border-radius:14px;padding:24px;box-shadow:0 5px 18px #164e6b0d}
+label{display:block;font-weight:700;margin:12px 0 5px}input,select,textarea{width:100%;padding:12px;border:1px solid #b9d6e5;border-radius:8px;font:inherit;background:#fff}textarea{min-height:100px;resize:vertical}
+.contact{text-align:center;background:#eaf7ff;border-radius:14px;padding:30px}.contact a{color:var(--blue);font-weight:700}
+.whatsapp-float{position:fixed;right:18px;bottom:18px;background:#168b50;color:white!important;text-decoration:none;padding:13px 17px;border-radius:30px;font-weight:bold;box-shadow:0 4px 14px #0003;z-index:10}
+footer{text-align:center;padding:22px;background:#dff3ff;color:#31566c}
+@media(max-width:560px){.hero{padding:55px 5%}nav{gap:12px}.formbox{padding:17px}}
+</style></head>
 <body>
-<header><div class="brand">Usha ID Card Studio</div><nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+<header><div class="brand">Usha ID Card Studio</div><nav><a href="#services">Services</a><a href="#gallery">Gallery</a><a href="#about">About</a><a href="#enquiry">Enquiry</a><a href="#contact">Contact</a></nav></header>
 <main>
-<div class="hero"><h1>Usha ID Card Studio</h1><p><strong>Your Identity, Our Design.</strong><br>Quality ID card solutions for schools and colleges.</p><a class="button" href="#contact">Contact Us</a></div>
+<div class="hero"><h1>Usha ID Card Studio</h1><p><strong>Your Identity, Our Design.</strong><br>Quality ID card solutions for schools and colleges since 2010.</p><a class="button" href="#enquiry">Request an Enquiry</a></div>
 <section id="services"><h2>Our Services</h2><div class="cards">
 <div class="card"><h3>School ID Cards</h3><p>Neat, professional identity cards for students and school staff.</p></div>
 <div class="card"><h3>College ID Cards</h3><p>Custom identity cards for colleges and educational institutions.</p></div>
-<div class="card"><h3>Custom Designs</h3><p>Designs created to suit your institution's identity and requirements.</p></div>
+<div class="card"><h3>Custom Designs</h3><p>Designs created to suit your institution's identity and requirements.</p></div></div></section>
+<section id="gallery"><h2>Sample ID Card Designs</h2><p style="text-align:center">Illustrative sample ideas. Final cards can be customized to your institution's details.</p><div class="gallery">
+<div class="sample"><div class="idcard"><div class="idhead">ABC PUBLIC SCHOOL</div><div class="portrait">★</div><div class="idname">STUDENT NAME</div><div class="idmeta">Class: 6 | Roll No: 012</div><div class="idmeta">Academic Year 2026–27</div><div class="idfoot">STUDENT IDENTITY CARD</div></div><strong>School Student Card</strong></div>
+<div class="sample"><div class="idcard"><div class="idhead" style="background:#39785e">CITY DEGREE COLLEGE</div><div class="portrait">✦</div><div class="idname">STUDENT NAME</div><div class="idmeta">B.Com | ID: 2026-015</div><div class="idmeta">Valid: 2026–27</div><div class="idfoot">COLLEGE IDENTITY CARD</div></div><strong>College Student Card</strong></div>
+<div class="sample"><div class="idcard"><div class="idhead" style="background:#79518d">INSTITUTION NAME</div><div class="portrait">✚</div><div class="idname">STAFF NAME</div><div class="idmeta">Teaching Staff</div><div class="idmeta">Employee No: 008</div><div class="idfoot">STAFF IDENTITY CARD</div></div><strong>Staff Identity Card</strong></div>
 </div></section>
 <section id="about"><h2>About Us</h2><div class="card"><p>Usha ID Card Studio has been serving identity card needs since <strong>2010</strong>. We focus on clear designs and dependable service for schools and colleges.</p></div></section>
+<section id="enquiry"><h2>Customer Enquiry</h2><p style="text-align:center">Fill in your requirements and send them directly to us on WhatsApp.</p>
+<form class="formbox" id="enquiryForm">
+<label for="name">Your name</label><input id="name" required placeholder="Enter your name">
+<label for="institution">School / College name</label><input id="institution" placeholder="Enter institution name">
+<label for="requirement">Requirement</label><select id="requirement"><option>School ID cards</option><option>College ID cards</option><option>Staff ID cards</option><option>Other custom design</option></select>
+<label for="quantity">Approximate quantity</label><input id="quantity" placeholder="e.g. 200">
+<label for="message">Additional details</label><textarea id="message" placeholder="Tell us what you need"></textarea>
+<button class="button" type="submit">Send Enquiry on WhatsApp</button></form></section>
 <section id="contact"><div class="contact"><h2>Contact Us</h2><p><strong>Usha ID Card Studio</strong><br>Vijayawada, Andhra Pradesh, India</p><p>Phone: <a href="tel:+919490515475">94905 15475</a></p><p>Email: <a href="mailto:ushassu.55@gmail.com">ushassu.55@gmail.com</a></p><a class="button" href="https://wa.me/919490515475">Chat on WhatsApp</a></div></section>
-</main>
+</main><a class="whatsapp-float" href="https://wa.me/919490515475">WhatsApp</a>
 <footer>© 2026 Usha ID Card Studio. All rights reserved.</footer>
-</body>
-</html>
+<script>
+document.getElementById('enquiryForm').addEventListener('submit',function(e){e.preventDefault();
+const v=id=>document.getElementById(id).value.trim();
+const msg='Hello Usha ID Card Studio, I would like to enquire about ID cards.\\nName: '+v('name')+'\\nSchool/College: '+v('institution')+'\\nRequirement: '+v('requirement')+'\\nQuantity: '+v('quantity')+'\\nDetails: '+v('message');
+window.open('https://wa.me/919490515475?text='+encodeURIComponent(msg),'_blank');});
+</script></body></html>
